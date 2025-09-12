@@ -104,7 +104,7 @@ curl -i -X PUT http://localhost:8080/blueprints/autor3/nuevoPlano -H "Content-Ty
 <img width="921" height="163" alt="image" src="https://github.com/user-attachments/assets/a80cd3f0-86d0-419b-a6b3-31aa43d875f2" />
 </p>
 
-## ✅​ Parte 2
+## ✅​ Parte 3
 
 - El API atiende **múltiples hilos** → había riesgos de **condiciones de carrera**.
 - Problemas detectados: crear con “check-then-act” (duplicados), updates que se pisan y lecturas no seguras.
